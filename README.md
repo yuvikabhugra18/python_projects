@@ -1,2 +1,13 @@
-# python_projects
-A well-structured collection of Python projects demonstrating proficiency in core programming, object-oriented design, and algorithmic problem-solving through practical implementations.
+# Python Calculator
+
+A simple command-line calculator built using Python.
+
+## Features
+- Addition
+- Subtraction
+- Multiplication
+- Division
+- Input validation for division by zero
+
+## Technologies Used
+- Python
